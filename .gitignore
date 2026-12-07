@@ -1,0 +1,18 @@
+# Dépendances
+node_modules/
+
+# Build Next.js
+.next/
+out/
+
+# Variables d'environnement
+.env
+.env*.local
+
+# Données locales générées à l'exécution
+data/
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
