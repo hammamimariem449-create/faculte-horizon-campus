@@ -106,9 +106,9 @@ export default function LoginPortal() {
         </div>
 
         <div className="login-hero-body">
-          <div className="login-eyebrow">
+                   <div className="login-eyebrow">
             <ShieldCheck size={14} />
-            Portail Unifié Node.js &amp; Next.js
+            Portail Étudiants, Professeurs &amp; Scolarité
           </div>
           <h1 className="login-hero-title">
             Un seul portail pour piloter la vie académique de la faculté.
